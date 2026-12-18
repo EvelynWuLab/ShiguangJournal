@@ -1,6 +1,6 @@
 # Shiguang Journal · 拾光手记
 
-**Keep the story behind the hours.** Shiguang Journal is a local Windows diary with manual time entries, weekly and monthly reviews, and an optional desktop companion. The app interface is in Simplified Chinese.
+**Keep the story behind the hours.** Shiguang Journal is a local Windows diary with manual time entries, weekly and monthly reviews, and an optional floating desktop pet. The app interface is in Simplified Chinese.
 
 **[Download v1.1.0 for Windows x64](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.1.0/ShiguangJournal-Setup-v1.1.0-x64.exe)** · [Release notes](https://github.com/EvelynWuLab/ShiguangJournal/releases/tag/v1.1.0) · [Sample week](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.1.0/sample-week.json) · [中文](README.md)
 
@@ -13,7 +13,7 @@ Download [sample-week.json](https://github.com/EvelynWuLab/ShiguangJournal/relea
 - Log up to six activities per day, or just write a note. A day with only a note counts as a journal day and stays out of the average for timed days.
 - [Review your week](review.jpg), compare categories and set goals. Export reviews to Word, yearly summaries to Excel or individual entries to CSV.
 - [Connect two keywords](links.jpg) to a specific entry, with a source and a follow-up question.
-- Choose a companion, dress it up and play together. It can stay on your desktop when you close the journal window.
+- Choose a companion, dress it up and play together. Choose **开启桌宠** to keep the pet floating on your desktop after closing the journal window. Drag it to reposition it, or click it to return to today’s entry.
 
 ## Installation and data
 
