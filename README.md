@@ -2,7 +2,9 @@
 
 **记下时间，也记下这一天。** 拾光手记是一款带有**桌面悬浮萌宠**的 Windows 本地日记。给阅读、写作和散步记下时间，再留一句手记。周末回看时，能看到时间花在哪里，也能想起当时在琢磨什么。
 
-**[下载 Windows x64 安装包 · v1.1.0](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.1.0/ShiguangJournal-Setup-v1.1.0-x64.exe)**　·　[发布说明与校验值](https://github.com/EvelynWuLab/ShiguangJournal/releases/tag/v1.1.0)　·　[English](README.en.md)
+**[下载 Windows x64 最新版](https://github.com/EvelynWuLab/ShiguangJournal/releases/latest)**　·　[安装与校验](#安装与校验)　·　[English](README.en.md)
+
+在发布页的 **Assets** 下选择 `.exe` 安装包。[直接下载 v1.4.2（default.exe）](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.4.2/default.exe)
 
 ![拾光手记的每日页面，左边是当天的三项记录与手记，右边是当日合计和本周进度](daily.jpg)
 
@@ -45,17 +47,21 @@
 
 ## 安装与校验
 
-此仓库提供 Windows 发行包、示例和说明，未包含完整工程源码。请在 [Releases](https://github.com/EvelynWuLab/ShiguangJournal/releases) 下载 `.exe`。程序需要 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)。
+拾光手记适用于 64 位 Windows。更新前建议先导出完整备份，然后退出手记和桌宠，运行安装包。v1.4.2 会检测 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/)，如果缺少该组件，会先询问你是否联网安装。
 
-v1.1.0 安装包**未做数字签名**。可在下载目录中打开 PowerShell，检查文件的 SHA-256 是否与下方相同。校验值用于比对文件内容，不能代替发布者签名。
+### v1.4.2 安装包校验
+
+[拾光手记 v1.4.2](https://github.com/EvelynWuLab/ShiguangJournal/releases/tag/v1.4.2) 的安装包在 GitHub 上名为 `default.exe`，大小为 22,682,624 字节。安装包未做数字签名。可在下载目录打开 PowerShell，运行下面的命令，将输出中的 Hash 与下方 SHA-256 比对。此校验值仅对应 v1.4.2。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\ShiguangJournal-Setup-v1.1.0-x64.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\default.exe"
 ```
 
 ```text
-e890af5dfeb06ca81c10919b558a7ed248cb2ce8b909f3198a073d88a9a3e924
+4babe25c2dd0cd9e7b0f67ea9b9c9ac04fd9a24515530b852c2b61901fc62691
 ```
+
+此仓库提供 Windows 发行包、示例和说明，未包含完整工程源码。
 
 ## 反馈
 
