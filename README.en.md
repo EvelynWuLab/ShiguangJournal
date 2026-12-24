@@ -2,7 +2,9 @@
 
 **Keep the story behind the hours.** Shiguang Journal is a local Windows diary with manual time entries, weekly and monthly reviews, and an optional floating desktop pet. The app interface is in Simplified Chinese.
 
-**[Download v1.1.0 for Windows x64](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.1.0/ShiguangJournal-Setup-v1.1.0-x64.exe)** · [Release notes](https://github.com/EvelynWuLab/ShiguangJournal/releases/tag/v1.1.0) · [中文](README.md)
+**[Download the latest Windows x64 release](https://github.com/EvelynWuLab/ShiguangJournal/releases/latest)** · [Installation and verification](#installation-and-verification) · [中文](README.md)
+
+Choose the `.exe` file under **Assets** on the release page. [Download v1.4.2 directly (default.exe)](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.4.2/default.exe)
 
 ![The daily journal shows three activities, a diary entry and progress toward a weekly goal](daily.jpg)
 
@@ -24,10 +26,21 @@ Each day can hold up to six activities. You can also just write a note. A note-o
 
 The [sample profile](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.1.0/sample-week.json) is optional. Import it to explore the fictional entries shown in the screenshots.
 
-## Installation and data
+## Installation and verification
 
-The installer requires 64-bit Windows and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). This release is **unsigned**. Compare the file hash with [SHA256SUMS.txt](https://github.com/EvelynWuLab/ShiguangJournal/releases/download/v1.1.0/SHA256SUMS.txt) to check download integrity.
+Shiguang Journal runs on 64-bit Windows. Before updating, export a full backup and quit the app and desktop pet. The v1.4.2 installer checks for the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) and asks for permission to install it online if needed.
+
+### Verify the v1.4.2 installer
+
+The unsigned [v1.4.2 installer](https://github.com/EvelynWuLab/ShiguangJournal/releases/tag/v1.4.2) is listed as `default.exe` on GitHub and is 22,682,624 bytes. Open PowerShell in the download folder and compare the resulting hash with the SHA-256 below. This value applies only to v1.4.2.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\default.exe"
+```
+
+```text
+4babe25c2dd0cd9e7b0f67ea9b9c9ac04fd9a24515530b852c2b61901fc62691
+```
 
 Journal data stays on the device.
-
 This repository distributes Windows builds and documentation. The complete application source is not included. For [bug reports](https://github.com/EvelynWuLab/ShiguangJournal/issues), use the sample profile or redact personal information.
